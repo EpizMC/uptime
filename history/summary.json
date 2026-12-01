@@ -44,17 +44,19 @@
     "url": "https://epizmc.freedev.app",
     "icon": "https://icons.duckduckgo.com/ip3/epizmc.freedev.app.ico",
     "slug": "epiz-studio",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 566,
-    "timeDay": 0,
-    "timeWeek": 504,
-    "timeMonth": 566,
-    "timeYear": 566,
-    "dailyMinutesDown": {}
+    "time": 573,
+    "timeDay": 663,
+    "timeWeek": 527,
+    "timeMonth": 573,
+    "timeYear": 573,
+    "dailyMinutesDown": {
+      "2026-12-01": 0
+    }
   }
 ]
