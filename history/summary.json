@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 216,
-    "timeDay": 64,
-    "timeWeek": 72,
-    "timeMonth": 216,
-    "timeYear": 216,
+    "time": 215,
+    "timeDay": 55,
+    "timeWeek": 69,
+    "timeMonth": 215,
+    "timeYear": 215,
     "dailyMinutesDown": {
       "2026-11-20": 3,
       "2026-11-21": 3,
@@ -32,11 +32,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 178,
-    "timeDay": 128,
-    "timeWeek": 141,
-    "timeMonth": 178,
-    "timeYear": 178,
+    "time": 174,
+    "timeDay": 53,
+    "timeWeek": 127,
+    "timeMonth": 174,
+    "timeYear": 174,
     "dailyMinutesDown": {}
   },
   {
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 282,
-    "timeDay": 290,
-    "timeWeek": 240,
-    "timeMonth": 282,
-    "timeYear": 282,
+    "time": 274,
+    "timeDay": 237,
+    "timeWeek": 229,
+    "timeMonth": 274,
+    "timeYear": 274,
     "dailyMinutesDown": {}
   },
   {
@@ -64,17 +64,15 @@
     "slug": "epiz-studio",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 558,
-    "timeDay": 620,
-    "timeWeek": 497,
-    "timeMonth": 558,
-    "timeYear": 558,
-    "dailyMinutesDown": {
-      "2026-12-16": 0
-    }
+    "time": 550,
+    "timeDay": 391,
+    "timeWeek": 475,
+    "timeMonth": 550,
+    "timeYear": 550,
+    "dailyMinutesDown": {}
   }
 ]
