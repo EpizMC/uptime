@@ -62,9 +62,9 @@
     "url": "https://epizmc.freedev.app",
     "icon": "https://icons.duckduckgo.com/ip3/epizmc.freedev.app.ico",
     "slug": "epiz-studio",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -73,8 +73,6 @@
     "timeWeek": 498,
     "timeMonth": 549,
     "timeYear": 549,
-    "dailyMinutesDown": {
-      "2026-12-17": 0
-    }
+    "dailyMinutesDown": {}
   }
 ]
