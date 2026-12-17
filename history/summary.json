@@ -11,8 +11,8 @@
     "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
     "time": 215,
-    "timeDay": 55,
-    "timeWeek": 69,
+    "timeDay": 54,
+    "timeWeek": 71,
     "timeMonth": 215,
     "timeYear": 215,
     "dailyMinutesDown": {
@@ -33,8 +33,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 174,
-    "timeDay": 53,
-    "timeWeek": 127,
+    "timeDay": 33,
+    "timeWeek": 135,
     "timeMonth": 174,
     "timeYear": 174,
     "dailyMinutesDown": {}
@@ -51,8 +51,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 274,
-    "timeDay": 237,
-    "timeWeek": 229,
+    "timeDay": 146,
+    "timeWeek": 219,
     "timeMonth": 274,
     "timeYear": 274,
     "dailyMinutesDown": {}
@@ -62,17 +62,19 @@
     "url": "https://epizmc.freedev.app",
     "icon": "https://icons.duckduckgo.com/ip3/epizmc.freedev.app.ico",
     "slug": "epiz-studio",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 550,
-    "timeDay": 391,
-    "timeWeek": 475,
+    "timeDay": 278,
+    "timeWeek": 494,
     "timeMonth": 550,
     "timeYear": 550,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-17": 0
+    }
   }
 ]
